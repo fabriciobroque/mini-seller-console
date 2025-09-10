@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Ana Silva",
+    "company": "Tech Solutions",
+    "email": "ana.silva@techsolutions.com",
+    "source": "Website",
+    "score": 95,
+    "status": "New"
+  },
+  {
+    "id": 2,
+    "name": "Bruno Costa",
+    "company": "Inova Corp",
+    "email": "bruno.costa@inovacorp.com",
+    "source": "Referral",
+    "score": 82,
+    "status": "Contacted"
+  },
+  {
+    "id": 3,
+    "name": "Carla Dias",
+    "company": "Market Growth",
+    "email": "carla.dias@marketgrowth.com",
+    "source": "Advertisement",
+    "score": 70,
+    "status": "Qualified"
+  },
+  {
+    "id": 4,
+    "name": "Daniel Martins",
+    "company": "Tech Solutions",
+    "email": "daniel.martins@techsolutions.com",
+    "source": "Website",
+    "score": 98,
+    "status": "New"
+  },
+  {
+    "id": 5,
+    "name": "Eduarda Lima",
+    "company": "Future Systems",
+    "email": "eduarda.lima@futuresystems.com",
+    "source": "Cold Call",
+    "score": 60,
+    "status": "Unqualified"
+  },
+  {
+    "id": 6,
+    "name": "Fábio Pereira",
+    "company": "Inova Corp",
+    "email": "fabio.p@inovacorp.com",
+    "source": "Referral",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": 7,
+    "name": "Gabriela Souza",
+    "company": "Market Growth",
+    "email": "g.souza@marketgrowth.com",
+    "source": "Website",
+    "score": 91,
+    "status": "Qualified"
+  },
+  {
+    "id": 8,
+    "name": "Henrique Almeida",
+    "company": "Future Systems",
+    "email": "h.almeida@futuresystems.com",
+    "source": "Advertisement",
+    "score": 75,
+    "status": "Contacted"
+  }
+]
